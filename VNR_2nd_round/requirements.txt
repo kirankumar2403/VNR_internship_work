@@ -1,0 +1,9 @@
+opencv-python
+numpy
+ultralytics
+scipy
+pyttsx3
+pytesseract
+pyzbar
+pylibdmtx
+Pillow 
